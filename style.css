@@ -1,0 +1,29 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #242a25; background: #f5f5ee; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(850px, calc(100% - 32px)); margin: 40px auto; }
+[hidden] { display: none !important; }
+.toolbar { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+button, .upload, summary { display: inline-block; border: 0; border-radius: 8px; padding: 12px 17px; background: #52775b; color: white; font: inherit; font-size: .9rem; font-weight: 650; cursor: pointer; }
+button:hover, summary:hover { background: #416448; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.secondary, .info summary, .ocr summary { color: #52775b; background: #e7f0e7; }
+.secondary:hover, .info summary:hover, .ocr summary:hover { background: #dceadc; }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.info, .ocr { position: relative; }
+.info p, #detected { position: absolute; z-index: 1; width: min(330px, 85vw); max-height: 320px; overflow: auto; margin: 8px 0 0; padding: 14px; border: 1px solid #e0e7de; border-radius: 8px; background: white; box-shadow: 0 8px 30px #334c3118; color: #48584b; font-size: .85rem; line-height: 1.5; }
+#detected p { margin: 4px 0; overflow-wrap: anywhere; }
+#image { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+.upload:has(+ #image:focus-visible) { outline: 3px solid #89aa90; }
+#preview { display: block; max-width: 100%; max-height: 220px; margin: 0 0 16px; border-radius: 8px; }
+#status, #download-status { color: #895b2f; font-size: .9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+#status:empty, #download-status:empty { display: none; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 4px; }
+td input { width: 100%; min-width: 125px; border: 1px solid #dce5da; border-radius: 6px; padding: 10px; font: inherit; color: inherit; }
+td input.uncertain { border-color: #dba365; }
+td button { background: transparent; color: #8c998d; padding: 8px; font-size: 1.2rem; }
+td button:hover { color: #a14242; background: #fff3f3; }
+@media (max-width: 500px) { main { margin: 20px auto; } }

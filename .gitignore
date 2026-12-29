@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.csv
+*.jpg
+*.jpeg
+*.png
+!/screenshot.png
+*.log
